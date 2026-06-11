@@ -1,0 +1,47 @@
+{
+  "name": "spax-utils",
+  "version": "0.1.0",
+  "description": "Small viewport utilities for lazy media, reveal animations, and active sections in single-page apps.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "tutorial.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "lazy-load",
+    "intersection-observer",
+    "viewport",
+    "spa",
+    "performance",
+    "scroll",
+    "reveal",
+    "sections"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "check": "node --check src/dom.js && node --check src/viewport.js && node --check src/lazy-images.js && node --check src/reveal.js && node --check src/sections.js && node --check src/viewport-manager.js && node --check src/index.js",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
